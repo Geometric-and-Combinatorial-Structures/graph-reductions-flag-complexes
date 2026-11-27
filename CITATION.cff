@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite this release when using its code, data or certificates."
+type: software
+title: "Code, data and certificates for Graph reductions and the topology of flag complexes"
+authors:
+  - family-names: "Espinoza"
+    given-names: "Jesús F."
+    affiliation: "Departamento de Matemáticas, Universidad de Sonora"
+    orcid: "https://orcid.org/0000-0001-5601-3634"
+  - family-names: "Frías-Armenta"
+    given-names: "Martín Eduardo"
+    affiliation: "Departamento de Matemáticas, Universidad de Sonora"
+    orcid: "https://orcid.org/0000-0002-7687-1270"
+  - family-names: "Hernández-Amador"
+    given-names: "Rosalía G."
+    affiliation: "Departamento de Matemáticas, Universidad de Sonora"
+    orcid: "https://orcid.org/0000-0001-9657-7012"
+  - family-names: "Hernández-Hernández"
+    given-names: "Héctor A."
+    affiliation: "Departamento de Matemáticas, Universidad de Sonora"
+    orcid: "https://orcid.org/0000-0002-4046-4841"
+version: "1.0.0"
+date-released: 2026-11-27
+doi: "10.5281/zenodo.24584682"
+repository-code: "https://github.com/Geometric-and-Combinatorial-Structures/graph-reductions-flag-complexes"
+url: "https://github.com/Geometric-and-Combinatorial-Structures/graph-reductions-flag-complexes/releases/tag/v1.0.0"
+abstract: "The software and data accompany the article “Graph reductions and the topology of flag complexes”. They include graph catalogues, classifiers for graph reduction and dismantlability, and certificates for the homology and topology of clique complexes. The repository provides instructions for checking individual certificates and regenerating the graph censuses. The source code is distributed under the MIT License. The authors’ original data, mathematical text and figures are distributed under CC BY 4.0. Third-party materials retain their original terms."
+keywords:
+  - "graph reductions"
+  - "flag complexes"
+  - "graph homology"
+  - "dismantlability"
+  - "graph enumeration"
+license:
+  - MIT
+  - CC-BY-4.0

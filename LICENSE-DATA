@@ -1,0 +1,9 @@
+The authors' original non-code data, mathematical text and figures in this
+repository are licensed under the Creative Commons Attribution 4.0
+International licence: https://creativecommons.org/licenses/by/4.0/ .
+
+Original code and executable scripts are distributed under the MIT License
+in LICENSE. Third-party material retains its own attribution and licence.
+In particular, the graph encodings from Adamaszek's classification are
+identified in finite/data/adamaszek_11_homology.json. The original source
+and bibliographic reference are listed in docs/bibliography.md.

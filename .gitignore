@@ -1,0 +1,9 @@
+/build/
+/results/
+/.venv/
+/quick-verification.json
+/src/atascadas
+*.o
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

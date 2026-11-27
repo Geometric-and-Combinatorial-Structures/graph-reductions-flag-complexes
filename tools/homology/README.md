@@ -1,0 +1,5 @@
+# Classifying residual graphs by homology
+
+The table classifier can leave $\mathbb F_2$-acyclic graphs outside $\mathfrak I_S$ without a contractibility certificate. For each such **residual**, this stage computes reduced integral homology in every degree and checks the coefficient formulas over $\mathbb F_2$ and $\mathbb F_3$. Nonzero integral homology excludes I-contractibility. The [full reproduction guide](../../docs/full-reproduction.md#required-adjudication-of-every-residual) gives the command and the conditions for completing the classification.
+
+`independent_homology_r2.py` implements integer boundary matrices and Smith reduction. `adjudicate_inventory_r2.py` reads an aggregated enumeration, runs that calculation on each residual and compares its field-homology predictions with Ripser through dimension two. It requires NumPy and Ripser and writes to a new directory outside the input run. Enumeration coverage and positive contractibility certificates are checked by the other stages of the full route.
